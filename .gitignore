@@ -1,0 +1,12 @@
+# Segredos e ambiente local
+.env
+.venv/
+venv/
+
+# Pasta de cache das fases seguintes
+cache/
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
